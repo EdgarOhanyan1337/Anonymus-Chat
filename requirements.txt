@@ -1,0 +1,6 @@
+aiogram
+SQLAlchemy
+aiosqlite
+alembic
+pydantic-settings
+python-dotenv
