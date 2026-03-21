@@ -1,0 +1,18 @@
+{
+    "start_message": "Welcome to Anonymous Chat Bot!\nSelect your language below:",
+    "btn_ru": "🇷🇺 Русский",
+    "btn_en": "🇬🇧 English",
+    "main_menu": "You can now start searching for a chat partner.",
+    "btn_start_chat": "▶️ Start Chat",
+    "btn_help": "ℹ️ Help",
+    "searching": "Searching for a partner... please wait.\nOr use /exit to cancel.",
+    "partner_found": "Partner found! You are now chatting anonymously.\nSend /exit to stop.",
+    "chat_ended": "Chat ended.",
+    "btn_report": "🚨 Report user",
+    "btn_new_chat": "🔄 Start new chat",
+    "report_submitted": "Report has been submitted to admins. Thank you.",
+    "banned_message": "You are permanently banned from using this bot.",
+    "muted_message": "You are muted. You cannot start a new chat until the mute expires in {duration} minutes.",
+    "in_queue_already": "You are already searching for a partner.",
+    "help_text": "This is an anonymous chat bot. Messages are relayed anonymously. Respect others!"
+}
